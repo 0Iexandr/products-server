@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_specs_sizes",
+  "info": {
+    "displayName": "Size"
+  },
+  "options": {},
+  "attributes": {
+    "width": {
+      "type": "integer"
+    },
+    "height": {
+      "type": "integer"
+    }
+  },
+  "config": {}
+}
